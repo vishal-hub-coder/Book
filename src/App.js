@@ -20,6 +20,8 @@ import PaymentPage from './pages/Paymentage';
 import BookChatbot from './components/BookChatbot';
 
 const App = () => {
+  const [name, setName] = useState("Vishal Chaubey");
+  console.log("My name is :",{name});
   return (
     <StatsProvider>
       <CartProvider>
@@ -31,7 +33,7 @@ const App = () => {
             <Route path="/books" element={<Books />} />
             <Route path="/contact" element={<Contect />} />
             <Route path="/cotegory" element={<Categories />} />
-            <Route path="/success" element={<Success />} />
+            <Route path="/success" element={<Success />} />1-
             <Route path="/users" element={<Users />} />
             <Route path='/fiction-books' element={<FictionBooks />} />
             <Route path='/non-fiction-books' element={<NonFictionBooks />} />
